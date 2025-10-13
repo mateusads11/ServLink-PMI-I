@@ -22,4 +22,4 @@ A plataforma ataca a dificuldade de encontrar profissionais verificados e a falt
 * **JavaScript (básico)** para interatividade da interface.
 
 ---
-**[Link para o protótipo online](URL_DO_SEU_GITHUB_PAGES_AQUI)**
+**https://mateusads11.github.io/ServLink-PMI-I/**
