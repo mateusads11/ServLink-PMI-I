@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Profissionais | ServLink</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .filter-sidebar { background-color: #ffffff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); position: sticky; top: 20px; }
+        .result-card { border: 1px solid #eceff1; border-radius: 10px; margin-bottom: 20px; transition: all 0.3s; background-color: white;}
+        .result-card:hover { box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); border-color: var(--accent-color); }
+        .card-img { width: 80px; height: 80px; object-fit: cover; border-radius: 50%; border: 3px solid var(--accent-color); }
+        .rating-chip { background-color: var(--accent-color); color: var(--secondary-color); font-weight: 700; padding: 4px 10px; border-radius: 5px; font-size: 0.9rem;}
+        .professional-name { color: var(--primary-color); font-weight: 700; }
+    </style>
+</head>
+<body>
+    
+  <nav class="navbar navbar-light bg-white border-bottom shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">ServLink</a>
+        <div class="d-flex">
+            <a href="index.html" class="btn btn-outline-secondary me-2 btn-sm">Voltar</a>
+            
+            <a href="painel_contratante.html" class="btn btn-primary btn-sm">Meu Painel</a>
+        </div>
+    </div>
+</nav>
+    <div class="container my-5">
+        <h2 class="mb-4" style="color: var(--primary-color); font-weight: 700;">Resultados da Busca: Diaristas em Florianópolis</h2>
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="filter-sidebar">
+                    <h5 class="mb-4 text-primary"><i class="bi bi-funnel-fill me-2"></i> Refinar Busca</h5>
+                    <div class="mb-3"><label class="form-label small" style="font-weight: 600;">Especialização</label><select class="form-select"><option selected>Diarista/Limpeza</option><option>Cozinheiro de Eventos</option></select></div>
+                    <div class="mb-3"><label class="form-label small" style="font-weight: 600;">Raio de Atuação</label><select class="form-select"><option selected>Até 5 km (Máxima Liquidez)</option><option>Até 10 km</option></select></div>
+                    <div class="mb-4">
+                        <label class="form-label small" style="font-weight: 600;">Status Legal</label>
+                        <div class="form-check"><input class="form-check-input" type="checkbox" id="filtroVerificado" checked><label class="form-check-label small" for="filtroVerificado">Apenas perfis **Verificados**</label></div>
+                        <div class="form-check"><input class="form-check-input" type="checkbox" id="filtroMEI"><label class="form-check-label small" for="filtroMEI">Apenas Prestadores com **MEI**</label></div>
+                    </div>
+                    <button class="btn btn-secondary w-100">Aplicar Filtros</button>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <p class="text-muted small mb-4">Encontrados 12 profissionais que atendem seus critérios em um raio de 5km.</p>
+
+                <div class="result-card p-3 d-flex align-items-center">
+                    <img src="https://via.placeholder.com/80/004d40/FFFFFF?text=JS" alt="Foto Profissional" class="card-img me-3">
+                    <div class="flex-grow-1">
+                        <h5 class="mb-1 professional-name">Julia Souza <i class="bi bi-patch-check-fill verified-icon"></i></h5>
+                        <p class="mb-1 small text-muted">Diarista Especializada (MEI) - 3.2km de você.</p>
+                        <p class="mb-0 small">
+                            <span class="rating-chip me-2"><i class="bi bi-star-fill small"></i> 4.8</span>
+                            <span class="text-secondary small">72 Avaliações | R$ 180/Diária</span>
+                        </p>
+                    </div>
+                    <div class="text-end d-grid gap-2">
+                        <a href="perfil_simulado.html" class="btn btn-primary btn-sm">Ver Perfil</a>
+                        <button class="btn btn-outline-primary btn-sm" onclick="window.location.href='avaliacao_simulada.html'">Simular Contratação</button>
+                    </div>
+                </div>
+
+                <div class="result-card p-3 d-flex align-items-center">
+                    <img src="https://via.placeholder.com/80/004d40/FFFFFF?text=RA" alt="Foto Profissional" class="card-img me-3">
+                    <div class="flex-grow-1">
+                        <h5 class="mb-1 professional-name">Roberto Almeida</h5>
+                        <p class="mb-1 small text-muted">Montador de Móveis (PF) - 4.5km de você.</p>
+                        <p class="mb-0 small">
+                            <span class="rating-chip me-2"><i class="bi bi-star-fill small"></i> 4.2</span>
+                            <span class="text-secondary small">15 Avaliações | R$ 150/Serviço</span>
+                        </p>
+                    </div>
+                    <div class="text-end d-grid gap-2">
+                        <a href="perfil_simulado.html" class="btn btn-primary btn-sm">Ver Perfil</a>
+                        <button class="btn btn-outline-primary btn-sm">Simular Contratação</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

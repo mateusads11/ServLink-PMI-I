@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliar Serviço e Liberar Pagamento | ServLink</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-light bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ServLink</a>
+            <a href="painel_contratante.html" class="btn btn-outline-secondary btn-sm">Voltar ao Painel</a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card p-5 shadow-lg">
+                    <h1 class="text-primary mb-3" style="font-weight: 700;"><i class="bi bi-check-circle-fill me-2"></i> Concluir Serviço e Avaliar</h1>
+                    
+                    <div class="alert alert-warning border-2 border-warning" style="background-color: #fff3cd40;">
+                        <p class="mb-0 small" style="font-weight: 600;">O pagamento de **R$ 180,00** está protegido pela **Garantia ServLink**.</p>
+                        <p class="mb-0 small">Sua avaliação confirma a conclusão do serviço e libera o valor para a profissional Julia Souza.</p>
+                    </div>
+
+                    <h4 class="text-secondary mt-4 mb-4">Serviço: Diária de Limpeza (14 de Outubro)</h4>
+
+                    <form>
+                        <h5 class="text-primary mb-3" style="font-weight: 600;">1. Como foi o serviço da profissional?</h5>
+                        <div class="mb-4">
+                            <label class="form-label">Qualidade do Trabalho (1 a 5 estrelas)</label>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-star-fill text-warning me-1" style="font-size: 1.5rem;"></i>
+                                <i class="bi bi-star-fill text-warning me-1" style="font-size: 1.5rem;"></i>
+                                <i class="bi bi-star-fill text-warning me-1" style="font-size: 1.5rem;"></i>
+                                <i class="bi bi-star-fill text-warning me-1" style="font-size: 1.5rem;"></i>
+                                <i class="bi bi-star text-warning" style="font-size: 1.5rem;"></i>
+                                <span class="ms-3 text-muted">(4 Estrelas)</span>
+                            </div>
+                        </div>
+
+                        <div class="mb-5">
+                            <label for="comentario" class="form-label">Deixe um comentário (Opcional)</label>
+                            <textarea class="form-control" id="comentario" rows="3" placeholder="Sua opinião é importante para outros clientes e para a reputação da profissional."></textarea>
+                        </div>
+                        
+                        <h5 class="text-primary mb-3" style="font-weight: 600;">2. Confirmação Final</h5>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="conclusao" required>
+                            <label class="form-check-label" for="conclusao">
+                                Eu confirmo que o serviço foi **concluído com sucesso** e autorizo a **liberação do pagamento** que estava em garantia.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-success btn-lg w-100">Confirmar Avaliação e Liberar Pagamento</button>
+
+                        <div class="text-center mt-3 small">
+                            <p class="text-muted mb-1">Após a confirmação, a profissional também será notificada para avaliar sua experiência como contratante.</p>
+                            <a href="#" class="text-danger">Precisa de ajuda ou quer reportar um problema?</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <a href="painel_contratante.html" class="btn btn-outline-secondary btn-sm">Voltar ao Painel</a>
+</body>
+</html>

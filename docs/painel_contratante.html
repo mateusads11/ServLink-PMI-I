@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Contratante | ServLink</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .dashboard-header { background-color: var(--primary-color); color: white; padding: 40px 0; margin-bottom: 30px; }
+        .dashboard-card { border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); transition: transform 0.3s; }
+        .credit-display { font-size: 3rem; font-weight: 700; color: var(--accent-color); }
+        .transaction-escrow { color: #fd7e14; font-weight: 600; }
+        .transaction-status-badge { font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-light bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ServLink</a>
+            <div class="d-flex">
+                <a href="listagem_profissionais.html" class="btn btn-primary me-3 btn-sm">Nova Busca</a>
+                <a href="index.html" class="btn btn-outline-secondary btn-sm">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="dashboard-header">
+        <div class="container">
+            <h1 class="mb-1" style="font-weight: 700;">Painel do Contratante</h1>
+            <p class="lead text-white-50">Gerencie seus serviços, pagamentos e segurança.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <div class="row mb-5">
+            <div class="col-md-4">
+                <div class="card dashboard-card p-4 text-center">
+                    <i class="bi bi-wallet-fill text-primary mb-2" style="font-size: 2rem;"></i>
+                    <p class="text-secondary mb-0">Seu Saldo de Créditos/Leads</p>
+                    <div class="credit-display mb-2">15</div>
+                    <small class="text-muted">Créditos restantes para desbloquear contatos</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card dashboard-card p-4 text-center">
+                    <i class="bi bi-chat-heart-fill text-accent mb-2" style="font-size: 2rem;"></i>
+                    <p class="text-secondary mb-0">Sua Reputação Mútua</p>
+                    <h3 class="mt-1"><span class="badge bg-success">4.9</span></h3>
+                    <small class="text-muted">Alto score atrai melhores profissionais</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card dashboard-card p-4 text-center">
+                    <i class="bi bi-shield-lock-fill text-danger mb-2" style="font-size: 2rem;"></i>
+                    <p class="text-secondary mb-0">Nível de Segurança</p>
+                    <h3 class="mt-1">
+                        <span class="badge bg-danger" data-bs-toggle="tooltip" data-bs-placement="top" title="Significa que a plataforma prioriza profissionais com o dossiê de confiança completo para você.">
+                            Máximo
+                        </span>
+                    </h3>
+                    <small class="text-muted">Você contrata profissionais com verificação de identidade e antecedentes.</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="card dashboard-card p-4">
+                    <h4 class="mb-4 text-primary"><i class="bi bi-bank me-2"></i> Pagamentos com Garantia</h4>
+                    <ul class="list-group list-group-flush">
+                        
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div><h6 class="mb-1">Serviço Diária - Julia Souza (14/Out)</h6><small class="transaction-escrow"><i class="bi bi-cash-coin me-1"></i> Aguardando Sua Avaliação para Liberar</small></div>
+                            <div>
+                                <span class="h5 mb-0 transaction-escrow me-3">R$ 180,00</span>
+                                <a href="avaliacao_simulada.html" class="btn btn-sm btn-warning transaction-status-badge">Avaliar e Liberar</a>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                             <div><h6 class="mb-1">Serviço de Garçom - Maria Clara (25/Out)</h6><small class="text-muted"><i class="bi bi-hourglass-split me-1"></i> Serviço Agendado. Valor em Garantia.</small></div>
+                            <div>
+                                <span class="h5 mb-0 text-secondary me-3">R$ 350,00</span>
+                                <span class="badge bg-secondary transaction-status-badge">Em Garantia</span>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div><h6 class="mb-1">Serviço Montagem - Roberto Almeida (28/Set)</h6><small class="text-success"><i class="bi bi-check-circle-fill me-1"></i> Concluído. Pagamento Liberado.</small></div>
+                            <div>
+                                <span class="h5 mb-0 text-success me-3">R$ 150,00</span>
+                                <span class="badge bg-success transaction-status-badge">Pago</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <button class="btn btn-outline-primary mt-4">Ver Histórico de Serviços</button>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="card dashboard-card p-4 mb-4" style="background-color: #e0f2f1;">
+                    <h5 class="text-primary mb-3"><i class="bi bi-calendar-check me-2"></i> Próximos Agendamentos</h5>
+                    <ul class="list-group list-group-flush small bg-transparent">
+                        <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0">**15/Out:** Diarista (Julia Souza)<span class="badge bg-primary">Ver Detalhes</span></li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0">**25/Out:** Garçom (Maria Clara)<span class="badge bg-primary">Ver Detalhes</span></li>
+                    </ul>
+                </div>
+
+                <div class="card dashboard-card p-4">
+                    <h5 class="text-primary mb-3"><i class="bi bi-folder-check me-2"></i> Documentação dos Prestadores</h5>
+                    <p class="small text-muted">Acesse os certificados de verificação dos profissionais que você contratou.</p>
+                    <ul class="list-group list-group-flush small">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Julia Souza (MEI) - 
+                            <span class="text-success fw-bold" data-bs-toggle="tooltip" data-bs-placement="top" title="Background Check: Verificação de antecedentes criminais.">
+                                Atestado de Antecedentes <i class="bi bi-info-circle"></i>
+                            </span>
+                            <button class="btn btn-sm btn-outline-success">Baixar</button>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Roberto Almeida (PF) - 
+                            <span class="text-success fw-bold" data-bs-toggle="tooltip" data-bs-placement="top" title="Know Your Customer: Confirmação da identidade do profissional.">
+                                Verificação de Identidade <i class="bi bi-info-circle"></i>
+                            </span>
+                            <button class="btn btn-sm btn-outline-secondary">Baixar</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+    </script>
+</body>
+</html>

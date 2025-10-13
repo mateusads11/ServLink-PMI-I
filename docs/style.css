@@ -1,0 +1,183 @@
+/* ============================================= */
+/* == ADIÇÕES PARA A PÁGINA DE PERFIL (V2)    == */
+/* ============================================= */
+
+/* Estilos gerais do cabeçalho do perfil e seções */
+.profile-header { 
+    background-color: #fcfcfc; 
+    padding: 40px 0; 
+    border-bottom: 3px solid var(--primary-color); 
+}
+.profile-img { 
+    width: 180px; height: 180px; object-fit: cover; 
+    border-radius: 50%; border: 6px solid #eceff1; 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); 
+}
+.rating-box { 
+    background-color: var(--primary-color); 
+    color: white; 
+    padding: 20px 10px; 
+    border-radius: 10px; 
+    font-size: 2rem; 
+    font-weight: 700; 
+    text-align: center; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.verified-badge { 
+    background-color: var(--accent-color); 
+    color: var(--secondary-color); 
+    padding: 6px 15px; 
+    border-radius: 20px; 
+    font-weight: 700; 
+    font-size: 0.9rem; 
+    cursor: pointer; /* Indica que é interativo */
+}
+.skill-badge { 
+    background-color: #e0f2f1; 
+    color: var(--primary-color); 
+    margin-right: 8px; 
+    margin-bottom: 8px; 
+    display: inline-block; 
+    padding: 8px 15px; 
+    border-radius: 20px; 
+    font-size: 0.9rem; 
+    font-weight: 500;
+}
+.section-card { 
+    padding: 30px; 
+    background-color: white; 
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #eceff1;
+}
+
+/* Card de Ação (Contratar) */
+.cta-card {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    text-align: center;
+}
+
+/* Novo Card de Reputação Mútua */
+.mutual-rating-card {
+    background-color: #e0f2f1; /* Cor de fundo suave para destaque */
+    border: 1px solid #b2dfdb;
+}
+.mutual-rating-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #b2dfdb;
+}
+.mutual-rating-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+.mutual-rating-item i {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+.mutual-rating-item div {
+    flex-grow: 1;
+}
+.mutual-rating-item strong {
+    color: var(--secondary-color);
+}
+.mutual-rating-badge {
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+/* ================================================= */
+/* == ADIÇÕES PARA A PÁGINA DE LISTAGEM (V2)      == */
+/* ================================================= */
+
+.filter-sidebar {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    top: 20px; /* Para o efeito "sticky" */
+}
+
+.result-card {
+    border: 1px solid #eceff1;
+    border-left: 5px solid transparent;
+    transition: all 0.3s ease;
+    overflow: hidden; /* Garante que os cantos arredondados funcionem */
+}
+
+.result-card:hover {
+    border-left: 5px solid var(--primary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+.result-card-photo {
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile-thumb {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+}
+
+.verified-badge-small {
+    font-size: 0.75rem;
+    font-weight: 700;
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    padding: 3px 10px;
+    border-radius: 15px;
+}
+
+.skill-badge-small {
+    background-color: #e0f2f1;
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 15px;
+    margin-right: 5px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.result-card-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    border-left: 1px solid #eceff1;
+}
+
+.result-card-action .btn {
+    padding: 8px 10px;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 767px) {
+    .result-card-action {
+        border-left: none;
+        border-top: 1px solid #eceff1;
+        align-items: flex-start;
+        text-align: left;
+    }
+    .result-card-action .btn {
+        width: auto !important;
+    }
+}
